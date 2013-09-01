@@ -15,11 +15,13 @@ $ npm install
 ``
 
 - To run tests (it will automatically rerun on file changes)
+
 ``
 $ grunt
 ``
 
 - To run only one time:
+
 ``
 $ grunt qunit
 ``
