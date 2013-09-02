@@ -14,6 +14,12 @@ $ sudo npm install -g grunt-cli
 $ npm install
 ``
 
+- Running jslint and tests
+
+``
+$ grunt
+``
+
 - To run tests
 
 ``
