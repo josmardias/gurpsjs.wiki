@@ -14,16 +14,16 @@ $ sudo npm install -g grunt-cli
 $ npm install
 ``
 
-- To run tests (it will automatically rerun on file changes)
+- To run tests
 
 ``
-$ grunt
+$ grunt test
 ``
 
-- To run only one time:
+- Automatically rerun on file changes
 
 ``
-$ grunt qunit
+$ grunt watch
 ``
 
 [1]: https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
