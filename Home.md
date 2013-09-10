@@ -2,10 +2,7 @@ GurpsJS is a generic library for GURPS 4th edition RPG System written in Javascr
 It's browser/server agnostic, and can be used to any Gurps application.
 
 ##Gurps
-[Generic Universal RolePlaying System][1]. It's a fun and very well designed RPG system by 
-
-##Generic Library
-
+[Generic Universal RolePlaying System][1]. It's a fun and very well designed RPG system by the american game designer Steve Jackson.
 
 ##Javascript
 It's the default browser language and can be used server-side as well (with projects like NodeJS). There are possible integrations with other languages and enviroments:
