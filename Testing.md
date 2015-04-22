@@ -14,10 +14,10 @@ $ sudo npm install -g grunt-cli
 $ npm install
 ``
 
-- Running jshint and tests
+- Running lint and tests
 
 ``
-$ grunt dev
+$ grunt
 ``
 
 - Running only tests
@@ -26,10 +26,10 @@ $ grunt dev
 $ grunt test
 ``
 
-- Automatically rerun "dev" on file changes
+- Automatically rerun lint and tests on file changes
 
 ``
-$ grunt
+$ grunt dev
 ``
 
 [1]: https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
