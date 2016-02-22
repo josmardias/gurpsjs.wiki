@@ -1,12 +1,6 @@
-This project use Jasmine framework to automated testing, through [Grunt][2] task runner.
+This project use Mocha and Chai to automated testing.
 
 To run the tests, follow this steps:
-
-- Install grunt-cli (you will need [Npm][1]) for global access
-
-``
-$ sudo npm install -g grunt-cli
-``
 
 - Inside the cloned repo, install the required node modules
 
@@ -14,23 +8,22 @@ $ sudo npm install -g grunt-cli
 $ npm install
 ``
 
-- Running lint and tests
+- Running lint checks
 
 ``
-$ grunt
+$ npm run lint
 ``
 
-- Running only tests
+- Running tests
 
 ``
-$ grunt test
+$ npm run test
 ``
 
-- Automatically rerun lint and tests on file changes
+- Automatically rerun tests file changes
 
 ``
-$ grunt dev
+$ npm run dev-watch
 ``
 
 [1]: https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
-[2]: http://gruntjs.com/
