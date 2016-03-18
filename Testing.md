@@ -23,7 +23,7 @@ $ npm run test
 - Automatically rerun tests file changes
 
 ``
-$ npm run dev-watch
+$ npm run dev:watch
 ``
 
 [1]: https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
